@@ -1,0 +1,17 @@
+body {
+  background: #000;
+  color: #fff;
+}
+.area-card,
+.meal-card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+.area-card:hover,
+.meal-card:hover {
+  transform: scale(1.05);
+}
+img {
+  max-height: 200px;
+  object-fit: cover;
+}
